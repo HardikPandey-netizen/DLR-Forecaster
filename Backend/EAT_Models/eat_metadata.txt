@@ -1,0 +1,60 @@
+EAT Ensemble Metadata
+======================
+
+Feature count: 32
+Features:
+  - temp
+  - Wind1
+  - WinDir
+  - GHI
+  - hour
+  - dayofyear
+  - hour_sin
+  - hour_cos
+  - doy_sin
+  - doy_cos
+  - winddir_sin
+  - winddir_cos
+  - temp_lag1
+  - temp_lag24
+  - temp_lag168
+  - temp_rmean3
+  - temp_rmean24
+  - temp_rstd24
+  - Wind1_lag1
+  - Wind1_lag24
+  - Wind1_lag168
+  - Wind1_rmean3
+  - Wind1_rmean24
+  - Wind1_rstd24
+  - GHI_lag1
+  - GHI_lag24
+  - GHI_lag168
+  - GHI_rmean3
+  - GHI_rmean24
+  - GHI_rstd24
+  - temp_x_wind
+  - ghi_x_hour
+
+Training Parameters (CatBoost):
+  iterations: 2000
+  learning_rate: 0.04
+  depth: 7
+  l2_leaf_reg: 4.0
+  random_seed: 42
+  verbose: 100
+  loss_function: RMSE
+  od_type: Iter
+  od_wait: 80
+
+Validation RMSEs:
+  A_95_5: 3.7248
+  B_50_50_FGSM: 6.2062
+  C_50_50_BIM: 6.5143
+  D_50_50_MIXED: 6.0576
+
+Final Ensemble Weights:
+  A_95_5: 0.3588
+  B_50_50_FGSM: 0.2154
+  C_50_50_BIM: 0.2052
+  D_50_50_MIXED: 0.2206

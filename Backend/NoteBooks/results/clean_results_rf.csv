@@ -1,0 +1,5 @@
+Algorithm,Horizon,RMSE,MAPE
+RandomForest,24h,33.925,1.952
+RandomForest,1m,29.502,1.437
+RandomForest,3m,25.865,1.326
+RandomForest,6m,21.699,1.162

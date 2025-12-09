@@ -1,0 +1,5 @@
+Algorithm,Horizon,RMSE,MAPE
+XGBoost,24h,11.822,0.661
+XGBoost,1m,11.55,0.632
+XGBoost,3m,10.661,0.6
+XGBoost,6m,10.105,0.627

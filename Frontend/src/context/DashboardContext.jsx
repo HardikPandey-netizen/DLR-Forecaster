@@ -1,4 +1,4 @@
-import React, { createContext, useState, useContext } from 'react';
+import React, { createContext, useState, useContext, useEffect } from 'react';
 
 const DashboardContext = createContext();
 
@@ -39,6 +39,29 @@ export const DashboardProvider = ({ children }) => {
 
   // "Side Models" are everything EXCEPT the active one
   const sideModels = Object.values(MODEL_CONFIG).filter(m => m.id !== activeModelKey);
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    const syncActiveModel = async () => {
+      try {
+        await fetch('http://localhost:8000/api/active-model', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ model_id: activeModelKey }),
+          signal: controller.signal,
+        });
+      } catch (err) {
+        if (err.name !== 'AbortError') {
+          console.error('Failed to sync active model to backend:', err);
+        }
+      }
+    };
+
+    syncActiveModel();
+
+    return () => controller.abort();
+  }, [activeModelKey]);
 
   return (
     <DashboardContext.Provider value={{ activeModel, sideModels, setActiveModelKey }}>

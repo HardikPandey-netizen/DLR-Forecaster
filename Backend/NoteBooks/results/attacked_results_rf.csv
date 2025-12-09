@@ -1,0 +1,13 @@
+file,attack,contamination,eps,RF_24h_RMSE,RF_24h_MAPE,RF_1m_RMSE,RF_1m_MAPE,RF_3m_RMSE,RF_3m_MAPE,RF_6m_RMSE,RF_6m_MAPE
+..\Dataset\Attacked data\BIM\20% BIM e=0.5.csv,BIM,20%,0.5,34.114,1.965,29.47,1.439,25.879,1.326,21.732,1.167
+..\Dataset\Attacked data\BIM\20% BIM e=1.csv,BIM,20%,1.0,34.017,1.957,29.53,1.442,25.91,1.335,21.778,1.18
+..\Dataset\Attacked data\BIM\20% BIM e=10.csv,BIM,20%,10.0,40.987,2.356,35.757,1.898,32.373,1.768,26.938,1.509
+..\Dataset\Attacked data\BIM\50% BIM e=0.5.csv,BIM,50%,0.5,34.429,1.976,29.528,1.456,25.936,1.339,21.794,1.181
+..\Dataset\Attacked data\BIM\50% BIM e=1.csv,BIM,50%,1.0,33.96,1.968,29.665,1.483,26.091,1.371,22.017,1.221
+..\Dataset\Attacked data\BIM\50% BIM e=10.csv,BIM,50%,10.0,48.528,2.784,43.11,2.54,42.136,2.488,34.89,2.073
+..\Dataset\Attacked data\FGSM\20% FGSM e=0.5.csv,FGSM,20%,0.5,33.769,1.947,29.522,1.44,25.911,1.333,21.737,1.17
+..\Dataset\Attacked data\FGSM\20% FGSM e=1.csv,FGSM,20%,1.0,34.045,1.965,29.595,1.46,25.945,1.339,21.8,1.181
+..\Dataset\Attacked data\FGSM\20% FGSM e=10.csv,FGSM,20%,10.0,35.91,2.045,34.099,1.858,32.333,1.768,27.18,1.527
+..\Dataset\Attacked data\FGSM\50% FGSM e=0.5.csv,FGSM,50%,0.5,34.242,1.966,29.535,1.455,25.916,1.338,21.77,1.181
+..\Dataset\Attacked data\FGSM\50% FGSM e=1.csv,FGSM,50%,1.0,34.298,1.978,29.496,1.477,26.106,1.369,22.068,1.224
+..\Dataset\Attacked data\FGSM\50% FGSM e=10.csv,FGSM,50%,10.0,42.398,2.478,43.707,2.634,42.897,2.535,35.54,2.1

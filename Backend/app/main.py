@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routers import stream
+from app.routers import stream, model_selection
 from app.services.data_loader import data_manager
 from app.services.model_manager import model_manager
 
@@ -15,6 +15,7 @@ app.add_middleware(
 )
 
 app.include_router(stream.router)
+app.include_router(model_selection.router)
 
 @app.on_event("startup")
 def on_startup():
